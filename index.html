@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Enrollment Form</title>
+</head>
+<body>
+
+    <h2>College Online Enrollment Form</h2>
+
+    <form>
+
+        <!-- Personal Information -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            First Name: <input type="text" name="firstname"><br><br>
+            Middle Name: <input type="text" name="middlename"><br><br>
+            Last Name: <input type="text" name="lastname"><br><br>
+
+            Birthday: <input type="date" name="birthday"><br><br>
+            Age: <input type="number" name="age"><br><br>
+
+            Birthplace: <input type="text" name="birthplace"><br><br>
+            Citizenship: <input type="text" name="citizenship"><br><br>
+
+        </fieldset>
+
+        <br>
+
+        
+        <fieldset>
+            <legend>Academic Information</legend>
+
+            Year Level:
+            <select name="yearlevel">
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+            <br><br>
+
+            Course:
+            <select name="course">
+                <option>ACT (Associate in Computer Technology)</option>
+                <option>BSOA (Business Office Administration)</option>
+                <option>ENTREP (Entrepreneurship)</option>
+                <option>HM (Hospitality Management)</option>
+                <option>CT (Computer Technology)</option>
+            </select>
+            <br><br>
+
+        </fieldset>
+
+        <br>
+
+        
+        <fieldset>
+            <legend>Other Information</legend>
+
+            Sex:
+            <input type="radio" name="sex" value="male"> Male
+            <input type="radio" name="sex" value="female"> Female
+            <br><br>
+
+            Civil Status:
+            <select name="civilstatus">
+                <option>Single</option>
+                <option>Married</option>
+            </select>
+            <br><br>
+
+            Contact No.: <input type="text" name="contact"><br><br>
+
+        </fieldset>
+
+        <br>
+
+        
+        <fieldset>
+            <legend>Credentials Submitted</legend>
+
+            <input type="checkbox" name="form138"> Form 138<br>
+            <input type="checkbox" name="form137"> Form 137<br>
+            <input type="checkbox" name="birthcert"> Birth Certificate<br>
+            <input type="checkbox" name="goodmoral"> Good Moral Certificate<br>
+            <input type="checkbox" name="psa"> PSA / NSO<br>
+
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
